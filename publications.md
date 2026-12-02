@@ -38,6 +38,7 @@ image:
 <p> <i class="fa fa-chevron-right" aria-hidden="true"></i>
 Cofresí, R.U., Drifka, K., Kareken, D. (2026). Mesocorticolimbic reactivity to a newly conditioned visual signal for alcohol ingestion in the human laboratory and its behavioral correlates. <em>Progress in Neuropsychopharmacology & Biological Psychiatry</em>  https://doi.org/10.1016/j.pnpbp.2026.112015 
 <br/>
+<a href="assets/docs/pub/Cofresi2026_PNBP.pdf" target="_blank" rel="noopener noreferrer"> <i class="fa fa-download icons"></i> </a>PDF |
 <a href="https://doi.org/10.1016/j.pnpbp.2026.112015" target="_blank" rel="noopener noreferrer"> <i class="fa fa-external-link" aria-hidden="true"></i></a> DOI
 </p>
 
